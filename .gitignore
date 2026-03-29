@@ -1,0 +1,16 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+session/
+session-*/
+.env
+.env.local
+*.log
+logs/
+.DS_Store
+Thumbs.db
+*.gguf
+*.bin
+models/
+tmp/
+temp/

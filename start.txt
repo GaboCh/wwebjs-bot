@@ -1,0 +1,2 @@
+(base) PS D:\llama 3.1\wwebjs\wwebjs-bot> npm start   
+npm start     
